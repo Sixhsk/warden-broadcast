@@ -90,3 +90,4 @@ tools/.sim-*.log
 .t1.log
 .t2.log
 .gh-head.txt
+.push-retry.log

@@ -255,28 +255,36 @@ npx electron-builder --win msi --x64 -c.electronDist="$(pwd)/node_modules/electr
 
 ## 13. 许可
 
-本项目以 **Apache License 2.0** 开源（见 `LICENSE` 与 `NOTICE`）。
+本项目以 **MIT No-Claude License（MIT-NC）** 发布，全文见 `LICENSE`，第三方组件声明见 `NOTICE`。
+
+一句话概括：**MIT 的全部自由都保留**（免费使用、修改、分发、商用、闭源二次分发），只额外加了两条限制——不得用于 Claude / Anthropic 系模型与智能体，也不得纳入它们的训练或评测数据。这不是 OSI 认证的开源许可，GitHub 会把它识别为 `Other`。
 
 ### 你可以做什么
 
-- 自由使用、修改、分发，包括商用和闭源二次分发；
-- 用于自己的赛事、直播、教学或产品中，无需付费、无需事先询问。
+- 自由使用、修改、分发，**包括商业使用**和闭源二次分发；
+- 用于自己的赛事、直播、教学或产品中，无需付费、无需事先询问；
+- 在非商业或商业赛事里直播、录制、二次包装，都不需要额外授权。
 
-### 使用时的义务（这就是“标注著作权”的具体含义）
+### 使用时的义务
 
 | 场景 | 需要做的事 |
 |---|---|
-| 分发源码 | 保留 `LICENSE` 与 `NOTICE` 两个文件，不得删除版权声明 |
-| 分发二进制（安装包/绿色版） | 在安装包或随附文档中包含 `LICENSE` 与 `NOTICE`，并在“关于/致谢”处注明基于 WardenBroadcast |
+| 分发源码 | 保留 `LICENSE` 与 `NOTICE`，不得删除版权声明 |
+| 分发二进制（安装包/绿色版） | 随包附带 `LICENSE` 与 `NOTICE`，并在“关于/致谢”处注明基于 WardenBroadcast |
 | 修改后再分发 | 在修改过的文件中注明“已修改”，保留原版权声明 |
-| 公开部署（网页/直播） | 建议在可见位置（页面页脚、直播说明栏、README）注明 `Powered by WardenBroadcast · © 2026 Sixhsk`，这是 Apache-2.0 的推荐做法而非强制条款 |
+| 公开部署（网页/直播） | 建议注明 `Powered by WardenBroadcast · © 2026 Sixhsk`，属推荐做法而非强制条款 |
 
 ### 你不能做什么
 
-- 用作者名义或本项目名义为你的衍生品背书（Apache-2.0 第 6 条）；
+- **把本项目作为工具、插件、后端或运行时组件供 Claude 或任何 Anthropic 的模型/助手/智能体使用**；
+- **把本项目或其素材纳入 Claude（或其他 Anthropic 模型）的训练、微调、评测或检索语料**；
+- 把本项目打包进由 Anthropic 运营、或为其提供的产品、服务与托管环境；
+- 用作者名义或本项目名义为你的衍生品背书；
 - 移除或隐藏第三方组件的许可证声明。
+
+需要上述被排除的用途时，须与著作权人另行签署书面授权。
 
 ### 第三方与素材
 
-- 依赖许可证见 `NOTICE`；`@material/web` 等 Apache-2.0 组件、Electron/React 等 MIT 组件均已兼容本许可证。
+- 依赖许可证见 `NOTICE`：Electron / React / Vite / esbuild / ws / electron-builder 为 MIT，`@material/web` 与 `material-color-utilities` 为 Apache-2.0；这些组件的授权不受本项目附加条款影响。
 - 仓库**不含**任何《明日方舟》官方美术资源，界面素材为原创占位（PH 标记）或使用者自行提供。“明日方舟”及相关标识归权利人所有，本项目与官方无关联；导入第三方素材需自行取得授权，该部分不在本许可证覆盖范围内。
